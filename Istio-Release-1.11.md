@@ -34,7 +34,7 @@ To get a PR merged into the release branch, it must first be merged into the mas
 
 A PR on the release branch will only be approved if:
 * The change is already on `master`. 
-> * exception: if a change only applies to the release branch, and should not go to `master`, a change can be submitted directly to the release branch, but please note this in the PR description.
+  * * exception: if a change only applies to the release branch, and should not go to `master`, a change can be submitted directly to the release branch, but please note this in the PR description.
 * The change is a bug fix, documentation enhancement, or testing enhancement. 
  * Changes that are risky may require a feature flag, especially after the 1.11.0 release.
  * Any change not meeting the above, such as a new feature or API, may require TOC approval.
