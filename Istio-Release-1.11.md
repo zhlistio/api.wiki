@@ -41,8 +41,4 @@ A PR on the release branch will only be approved if:
 
 Note: on the [istio.io](https://github.com/istio/istio.io) repo, changes should go directly to master until after the 1.10.0 launch. The changes will appear on [preliminary istio.io](https://preliminary.istio.io/).
 
-```
-Visit [istio.io](https://istio.io/) to learn how to use Istio.
-```
-
 
